@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nom de l'application -->
+    <string name="app_name">SatFinder Pro</string>
+
+    <!-- Écran Splash -->
+    <string name="splash_title">SatFinder Pro</string>
+    <string name="splash_subtitle">Alignez votre antenne parfaitement</string>
+
+    <!-- Écran Login -->
+    <string name="login_title">Connexion</string>
+    <string name="login_subtitle">Connectez-vous pour accéder à l\'application</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="login_no_account">Pas encore de compte ?</string>
+    <string name="login_register">S\'inscrire</string>
+    <string name="login_error_empty">Veuillez remplir tous les champs</string>
+    <string name="login_error_invalid">Email ou mot de passe incorrect</string>
+
+    <!-- Écran Register -->
+    <string name="register_title">Créer un compte</string>
+    <string name="register_subtitle">Inscrivez-vous pour utiliser SatFinder Pro</string>
+    <string name="register_name_hint">Nom complet</string>
+    <string name="register_email_hint">Email</string>
+    <string name="register_password_hint">Mot de passe</string>
+    <string name="register_button">S\'inscrire</string>
+    <string name="register_has_account">Déjà un compte ?</string>
+    <string name="register_login">Se connecter</string>
+    <string name="register_success">Inscription réussie !</string>
+    <string name="register_error_name">Le nom est requis</string>
+    <string name="register_error_email">Email invalide</string>
+    <string name="register_error_password">Le mot de passe doit contenir au moins 6 caractères</string>
+
+    <!-- Écran Principal -->
+    <string name="main_title">SatFinder Pro</string>
+    <string name="main_location">Position GPS</string>
+    <string name="main_location_format">Lat: %1$s, Lon: %2$s</string>
+    <string name="main_location_detecting">Détection en cours...</string>
+    <string name="main_satellite">Satellite</string>
+    <string name="main_azimuth">Azimut</string>
+    <string name="main_elevation">Élévation</string>
+    <string name="main_skew">Skew</string>
+    <string name="main_compass">Boussole</string>
+    <string name="main_signal_quality">Qualité du signal</string>
+    <string name="main_status_align">Alignez votre antenne</string>
+    <string name="main_status_aligned">Satellite aligné !</string>
+    <string name="main_save">Sauvegarder</string>
+    <string name="main_history">Historique</string>
+    <string name="main_saved">Alignement sauvegardé</string>
+    <string name="main_logout">Déconnexion</string>
+    <string name="main_logout_confirm">Voulez-vous vraiment vous déconnecter ?</string>
+
+    <!-- Écran Sélection Satellite -->
+    <string name="satellite_select_title">Sélection du Satellite</string>
+    <string name="satellite_select_subtitle">Choisissez un satellite à aligner</string>
+
+    <!-- Satellites -->
+    <string name="sat_nilesat">Nilesat 7°W</string>
+    <string name="sat_astra">Astra 19.2°E</string>
+    <string name="sat_eutelsat">Eutelsat 7°E</string>
+    <string name="sat_hotbird">Hotbird 13°E</string>
+    <string name="sat_badr">Badr 26°E</string>
+
+    <!-- Écran Historique -->
+    <string name="history_title">Historique des Alignements</string>
+    <string name="history_subtitle">Vos alignements précédents</string>
+    <string name="history_empty">Aucun historique</string>
+    <string name="history_empty_subtitle">Vos alignements sauvegardés apparaîtront ici</string>
+    <string name="history_delete">Supprimer</string>
+    <string name="history_delete_confirm">Supprimer cet alignement ?</string>
+    <string name="history_azimuth_short">Az:</string>
+    <string name="history_elevation_short">El:</string>
+
+    <!-- Messages d'erreur -->
+    <string name="error_gps">Impossible d\'obtenir la position GPS</string>
+    <string name="error_sensor">Capteur non disponible</string>
+    <string name="error_general">Une erreur s\'est produite</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Oui</string>
+    <string name="dialog_no">Non</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Annuler</string>
+
+    <!-- Permissions -->
+    <string name="permission_location_title">Permission de localisation</string>
+    <string name="permission_location_message">Cette application nécessite l\'accès à votre position pour calculer les angles d\'alignement.</string>
+    <string name="permission_denied">Permission refusée. Certaines fonctionnalités seront limitées.</string>
+
+    <!-- Son et vibration -->
+    <string name="sound_aligned">Satellite Nilesat aligné !</string>
+    <string name="vibration_pattern">Vibration lors de l\'alignement</string>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <!-- Splash Screen - Écran de démarrage avec animation -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.satfinderpro.ui.splash.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splashFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Écran de connexion -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.satfinderpro.ui.auth.LoginFragment"
+        android:label="Connexion"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Écran d'inscription -->
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.satfinderpro.ui.auth.RegisterFragment"
+        android:label="Inscription"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_registerFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Écran principal - Alignement satellite -->
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.satfinderpro.ui.main.MainFragment"
+        android:label="SatFinder Pro"
+        tools:layout="@layout/fragment_main">
+        <action
+            android:id="@+id/action_mainFragment_to_historyFragment"
+            app:destination="@id/historyFragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_satelliteSelectionFragment"
+            app:destination="@id/satelliteSelectionFragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Écran de sélection du satellite -->
+    <fragment
+        android:id="@+id/satelliteSelectionFragment"
+        android:name="com.example.satfinderpro.ui.satellite.SatelliteSelectionFragment"
+        android:label="Sélection Satellite"
+        tools:layout="@layout/fragment_satellite_selection">
+        <action
+            android:id="@+id/action_satelliteSelectionFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Écran de l'historique -->
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.satfinderpro.ui.history.HistoryFragment"
+        android:label="Historique"
+        tools:layout="@layout/fragment_history">
+        <action
+            android:id="@+id/action_historyFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
